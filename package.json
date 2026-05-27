@@ -1,0 +1,25 @@
+{
+  "name": "clase-29-pantalla-candidatos",
+  "version": "1.0.0",
+  "description": "Backend básico con Express",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/omegasebas/clase-29-pantalla-candidatos.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/omegasebas/clase-29-pantalla-candidatos/issues"
+  },
+  "homepage": "https://github.com/omegasebas/clase-29-pantalla-candidatos#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
